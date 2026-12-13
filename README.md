@@ -1,8 +1,10 @@
-# 🏪 Sistema de Gestión de Inventario
+# 🏪 Sistema de Gestión de Bodega · Mig-Outlet
 
-Sistema web desarrollado en Django para la gestión integral de una ferretería, incluyendo inventario, ventas, compras, proveedores y reportes.
+Aplicación web en Django para gestionar las bodegas y tiendas de **Mig-Outlet**, inspirada en los sistemas ERP, que reemplaza el control de inventario en papel. Incluye inventario, ventas, compras, proveedores, sucursales y estadísticas.
 
-**Desarrollado por:** [Ignacio Ortega , Joaquin Apablaza, Camilo Moya, Ignacio Molina, Renato Alvarez]
+Proyecto de la asignatura **Evaluación de Proyectos Informáticos** de Ingeniería Civil en Computación, mención Informática, en la Universidad Tecnológica Metropolitana (UTEM), segundo semestre de 2025.
+
+**Equipo:** Ignacio Ortega, Joaquín Apablaza, Camilo Moya, Ignacio Molina y Renato Álvarez.
 
 ## 📋 Características
 
@@ -40,8 +42,8 @@ Antes de comenzar, asegúrate de tener instalado:
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/Reta-001/management-system.git
-cd management-system/proyecto_principal
+git clone https://github.com/Nacho880/Gestion-de-Bodega.git
+cd Gestion-de-Bodega/proyecto_principal
 ```
 
 ### 2. Crear entorno virtual
@@ -66,7 +68,7 @@ pip install -r requirements.txt
 ```
 
 ### 5. Configurar base de datos
-1. Crear una base de datos MySQL llamada `ferreteria_db`
+1. Crear una base de datos MySQL llamada `bodega_db`
 2. Copiar `.env.example` a `.env`
 3. Editar `.env` con tus credenciales de base de datos
 
@@ -156,7 +158,7 @@ Crea un archivo `.env` en la raíz del proyecto con las siguientes variables:
 ```env
 DEBUG=True
 SECRET_KEY=tu_clave_secreta_aqui
-DATABASE_NAME=ferreteria_db
+DATABASE_NAME=bodega_db
 DATABASE_USER=tu_usuario_mysql
 DATABASE_PASSWORD=tu_password_mysql
 DATABASE_HOST=localhost
@@ -185,46 +187,6 @@ python manage.py collectstatic --noinput
 # Ejecutar tests
 python manage.py test
 ```
-
-### Git
-```bash
-# Ver estado del repositorio
-git status
-
-# Ver ramas
-git branch
-
-# Cambiar de rama
-git checkout nombre-rama
-
-# Crear nueva rama
-git checkout -b nueva-rama
-
-# Agregar cambios
-git add .
-
-# Hacer commit
-git commit -m "Descripción del cambio"
-
-# Subir cambios
-git push origin nombre-rama
-```
-
-## 🤝 Flujo de Trabajo
-
-### Para colaboradores nuevos:
-1. Clonar el repositorio
-2. Crear rama para tu funcionalidad: `git checkout -b feature/nombre-funcionalidad`
-3. Hacer cambios y commits
-4. Crear Pull Request en GitHub
-5. Esperar revisión y aprobación
-6. Fusionar cambios
-
-### Para cambios diarios:
-1. Actualizar tu rama: `git pull origin main`
-2. Trabajar en tu funcionalidad
-3. Hacer commits frecuentes con mensajes claros
-4. Subir cambios: `git push origin tu-rama`
 
 ## 🚀 Despliegue en Vercel
 
@@ -331,7 +293,7 @@ El proyecto incluye los siguientes archivos para Vercel:
 
 ## 📞 Contacto y Soporte
 
-- **Repositorio**: https://github.com/Reta-001/management-system
+- **Repositorio**: https://github.com/Nacho880/Gestion-de-Bodega
 - **Issues**: Usar la sección Issues de GitHub para reportar bugs o solicitar funcionalidades
 
 ## 🙏 Agradecimientos
@@ -396,8 +358,4 @@ Al crear salidas (ventas), puedes:
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia MIT. Ver el archivo [LICENSE](LICENSE) para más detalles.
-
----
-
-**¡Gracias por contribuir al proyecto! 🎉** 
+Proyecto académico desarrollado en la UTEM.
